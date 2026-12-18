@@ -1,7 +1,6 @@
 # Predictive Fleet Optimization: SQL Telemetry Audit (Diesel & Tires)
 
-**Author:** Baruni Cervantes | [LinkedIn](https://www.linkedin.com/in/baruni-david-c-2b78a157/) | [Tableau Public Profile](https://public.tableau.com/app/profile/baruni.david.cervantes.su.rez/vizzes) | Medium Walkthrough *(Coming Soon)*
-
+**Author:** Baruni Cervantes | [LinkedIn](https://www.linkedin.com/in/baruni-david-c-2b78a157/) | [Tableau Public Dashboard](https://public.tableau.com/app/profile/baruni.david.cervantes.su.rez/viz/Predictive_Fleet_Optimization_2026/ExecutiveDashboard) | Medium Walkthrough *(Coming Soon)*
 ---
 
 ## 1. Executive Summary (Ask)
